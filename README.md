@@ -1,8 +1,8 @@
 # 📦 Box.js
 
-![npm version](https://shields.io)
-![license](https://shields.io)
-![npm downloads](https://shields.io)
+[![npm version](https://img.shields.io/badge/npm-v1.0.0-blue)](https://www.npmjs.com/package/box-manipulator)
+[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/waiUnicorn/box-manipulator/blob/main/LICENSE)
+[![npm downloads](https://img.shields.io/badge/downloads-0%2Fmonth-brightgreen)](https://www.npmjs.com/package/box-manipulator)
 
 A lightweight, chainable JavaScript wrapper for safe and effortless DOM manipulation, event handling, and form validation.
 
