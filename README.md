@@ -1,4 +1,5 @@
-# 📦 Box.js
+# 📦 box-manipulator
+# 📦 box.js
 
 [![npm version](https://img.shields.io/badge/npm-v1.0.0-blue)](https://www.npmjs.com/package/box-manipulator)
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/waiUnicorn/box-manipulator/blob/main/LICENSE)
@@ -20,13 +21,23 @@ A lightweight, chainable JavaScript wrapper for safe and effortless DOM manipula
 You can install the package via npm:
 
 ```bash
-npm install your-username-box
+npm install box-manipulator
 
 Or link it directly as an ES6 Module in your HTML:
 
 <script type="module">
-  import Box from './node_modules/your-username-box/Box.js';
+  import Box from 'https://cdn.jsdelivr.net/npm/box-manipulator@1.0.0/box.js';
 </script>
+
+Or
+
+<script type="module">
+  import Box from 'https://unpkg.com/box-manipulator@1.0.0/box.js';
+</script>
+
+Or
+
+<script src="https://unpkg.com/box-manipulator@1.0.0/box-min.js"></script>
 
 🚀 Quick Start
 
